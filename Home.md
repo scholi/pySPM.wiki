@@ -1,6 +1,13 @@
 Welcome to the pySPM wiki!
 
-pySPM is a python library to handle SPM data. It can read xml fileformat for the moment, but you can import RAW data from any other source and then handle the data with this library.
+pySPM is a python library to handle SPM data. It can read:
+
+* Nanoscan .xml
+* Bruker SPM images
+* Nanonis .sxm
+* iontof
+    * .ita
+    * .itm
 
 # Documentation
 
