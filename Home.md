@@ -19,6 +19,21 @@ Each block is composed by a header followed by its name and then its value/data.
 
 ![](https://github.com/scholi/pySPM/blob/master/doc/block_structure.svg)
 
+### Block type
+Only 4 different types have been encountered in ITA/ITM files. Those are:
+
+#### Type 00
+Those block have no children and the value contains only data. The data type (string/int/float/etc.) is not written in the header. The user should know what is the type of data depending on the block path.
+
+#### Type 01
+Those block are block containing children. Similar to a folder. The value is then composed only of headers defining the name and position of all the children (see Value header and Child header below).
+
+#### Type 03
+Big block are chunked in several smaller blocks. Type 01 are chunks in several blocks and all "Next-Block" are of type 03. The structure is exactly the same as 01 type though.
+
+#### Type 80 (128 in decimal)
+Those blocks have no children and contain data compressed with zlib. It usually stores array of data as a stack of floats.
+
 ## Value
 
 ### Value header
