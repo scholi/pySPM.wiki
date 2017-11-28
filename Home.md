@@ -10,6 +10,7 @@ pySPM is a python library to handle SPM data. It can read:
     * .itm
 
 # Documentation
+The documentation is still in its early stage, but here is an exhaustive list of the functions with examples:
 
 See https://github.com/scholi/pySPM/blob/master/doc/pySPM%20Documentation.ipynb
 
