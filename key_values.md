@@ -15,6 +15,7 @@ String-Value length | String Value | Unknown
 * b is found to be 0
 * length1 is always equal to length2 and is found to be the value length (from key-length to the end of the block)
 * c seems to be always equal to 0
+* the last 13 unknown bytes seems to be also equal to zero.
 
 ### ITM
 In the ITM files, the raw data contains '  20' Blocks (without quotes) which contains value recorded during the measurement. In this case the 16 first bytes a,b,length1 and length2 are omitted in order to save space. The last 13 empty bytes are still there though...
