@@ -22,7 +22,7 @@ Each block is composed by a header followed by its name and then its value/data.
 
 **N**: usually gives the number of children of block types 01/03.
 
-**ID**: If several blocks have the same name, then they should have different ID. It usually starts at 0 and increase monotonically for all following blocks. It was found that block which are overwritten (e.g. information about the mass calibration sf/k0) are increased, but the blocks of lower ID are not kept. In order to solve this issue pySPM.Block.goto provides the lazy argument, which can be set to True in order to return the first children found of a given name without having to know its ID.
+**ID**: If several blocks have the same name, then they should have different ID. It usually starts at 0 and increase monotonically for all following blocks. It was found that block which are overwritten (e.g. information about the mass calibration sf/k0) are increased, but the blocks of lower ID are not kept. In order to solve this issue `pySPM.Block.goto` provides the _lazy_ argument, which can be set to _True_ in order to return the first children found of a given name without having to know its ID.
 
 ### Block type
 Only 4 different types have been encountered in ITA/ITM files. Those are:
