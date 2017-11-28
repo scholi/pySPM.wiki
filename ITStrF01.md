@@ -20,6 +20,9 @@ Each block is composed by a header followed by its name and then its value/data.
 
 ![](https://github.com/scholi/pySPM/blob/master/doc/block_structure.svg)
 
+N: usually gives the number of children of block types 01/03.
+ID: It several blocks have the same name, then they should have different ID. It usually starts at 0 and increase monotonically for all following blocks. It was found that block which are overwritten, such information about the mass calibration (sf/k0) are increased, but the blocks of lower ID are not kept.
+
 ### Block type
 Only 4 different types have been encountered in ITA/ITM files. Those are:
 
