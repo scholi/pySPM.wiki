@@ -22,7 +22,7 @@ Each block is composed by a header followed by its name and then its value/data.
 Only 4 different types have been encountered in ITA/ITM files. Those are:
 
 #### Type 00
-Those block have no children and the value contains only data. The data type (string/int/float/etc.) is not written in the header. The user should know what is the type of data depending on the block path.
+Those block have no children and the value contains only data. The data type (string/int/float/etc.) is not written in the header. The user should know what is the type of data depending on the block path. Sometime [[key/values|key_values]] are stored.
 
 #### Type 01
 Those block are block containing children. Similar to a folder. The value is then composed only of headers defining the name and position of all the children (see Value header and Child header below).
