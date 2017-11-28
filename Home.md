@@ -5,3 +5,7 @@ pySPM is a python library to handle SPM data. It can read xml fileformat for the
 # Documentation
 
 See https://github.com/scholi/pySPM/blob/master/doc/pySPM%20Documentation.ipynb
+
+# Fileformat
+
+![ITStrF01 fileformat](https://github.com/scholi/pySPM/blob/master/doc/ITStrF01.svg)
