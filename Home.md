@@ -15,7 +15,7 @@ The fileformat ITStrF01 is composed by 8-bytes forming the word "ITStrF01" follo
 
 ## Block structure
 
-Each block is composed by a header followed by its name and then its value/data. All values are in uint32 or uint64.
+Each block is composed by a header followed by its name and then its value/data. All values are in uint32.
 
 ![](https://github.com/scholi/pySPM/blob/master/doc/block_structure.svg)
 
@@ -43,6 +43,7 @@ Blocks of type 01 and 03 have children. There value thus start with a header com
 
 ### Child header
 The 41 bytes of the value header is then followed by several 33-bytes long block giving info for every children.
+All values are in uint32 or uint64 if not explicitly specified.
 
 ![](https://github.com/scholi/pySPM/blob/master/doc/child_header.svg)
 
