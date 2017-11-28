@@ -7,7 +7,8 @@ UINT32 | UINT32 |  UINT32  |  UINT32 |   UINT32   |  UTF16   | UINT16 |   INT64 
    a   |   b    |  length1 | length2 | key-length | key-name |    c   | INT value | FLOAT value | 
 
       UINT32        |    UTF16     | 13 × BYTES
-String-Value length | String Value | Unknown```
+String-Value length | String Value | Unknown
+```
 
 ## Notes
 * a is found to be equal to 19 (13-00-00-00 in hex)
