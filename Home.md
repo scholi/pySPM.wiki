@@ -8,6 +8,8 @@ See https://github.com/scholi/pySPM/blob/master/doc/pySPM%20Documentation.ipynb
 
 # Fileformat
 
+The fileformat ITStrF01 is composed by 8-bytes forming the word "ITStrF01" followed by an unknown number of blocks of unknown size. The size can be found in the header of each block. The blocks form a filesystem type where the first block is "root" and its value is a list of children's block. The leaf-blocks are of type 0019000000 or 8019000000 and contains data.
+
 ![ITStrF01 fileformat](https://github.com/scholi/pySPM/blob/master/doc/ITStrF01.svg)
 
 ## Supplementary infos
