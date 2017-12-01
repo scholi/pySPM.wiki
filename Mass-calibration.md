@@ -5,3 +5,7 @@ For a particle of mass _m_ and energy _E_ we have
 so if the detection path length is _L_
 
 ![t=\frac{L}{v}=L\sqrt{\frac{m}{2E}}](http://mathurl.com/yb7abezw.png)
+
+if the energy _E_=_q∙U_ for the charge _q_ and the voltage _U_.
+
+![m=\frac{2qU}{L^2}t^2](http://mathurl.com/ycpmpjdj.png)
