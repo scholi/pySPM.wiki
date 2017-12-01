@@ -27,3 +27,7 @@ Here is an explanation of the [[ITStrF01 fileformat|ITStrF01]] used by iontof in
 
 # ToF-SIMS theory
 [[Mass calibration]]
+
+[[Time of flight correction]]
+
+[[Dead time correction]]
