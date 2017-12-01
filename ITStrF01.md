@@ -55,6 +55,6 @@ All values are in uint32 or uint64 if not explicitly specified.
 
 ## Supplementary infos
 
-N is usually the number of children. It was found that some block have children with N=0. In this special case, the number of children can be read by "nums" in the value-header.
+N is usually the number of children. It was found that some block have children with N=0. In this special case, the number of children can be read by "nums" in the value-header. It is though not always the case and some blocks have N=0 with zero children, but with nums>0. It seems not to be a problem for the reading up to now.
 
 The blocks after "nums" (green+a+b+c+d+e) are all equal to 0 if there is no Next Block. Otherwise it gives information about NextBlock. It's why the "green" block can only have value of 00 00 00 00 00 or 03 19 00 00 00. c will tell how many children are present in the Next-Block. d seems to be in the same range as the size, but not exactly equal to it. We don't use those information as it's redundant and those can be read in the header of the Next-Block.
