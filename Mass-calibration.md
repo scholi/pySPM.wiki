@@ -1,0 +1,7 @@
+For a particle of mass _m_ and energy _E_ we have
+
+![E=\frac{1}{2}mv^2\;\Rightarrow\;v=\sqrt{\frac{2E}{m}}](http://mathurl.com/ybqg8hts.png)
+
+so if the detection path length is _L_
+
+![t=\frac{L}{v}=L\sqrt{\frac{m}{2E}}](http://mathurl.com/yb7abezw.png)
