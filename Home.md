@@ -25,6 +25,10 @@ Here is an explanation of the [[ITStrF01 fileformat|ITStrF01]] used by iontof in
 * .isi
 * .spm
 
+## Bruker AFM
+The headers are in human readable. It is believed that the data are encoded with latin1.
+If not, you can specify then encoding by passing the argument "encoding" to `Bruker.get_channel(encoding='latin1')` and `Bruker.list_channels(encoding='latin1')`
+
 # ToF-SIMS theory
 [[Mass calibration]]
 
