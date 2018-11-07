@@ -14,6 +14,15 @@ The documentation is still in its early stage, but here is an exhaustive list of
 
 See https://github.com/scholi/pySPM/blob/master/doc/pySPM%20Documentation.ipynb
 
+## pySPM tools
+[[timer]]
+
+[[plotter]]
+
+[[stability]]
+
+[[spectra]]
+
 # Fileformat
 ## Iontof ITStrF01
 Here is an explanation of the [[ITStrF01 fileformat|ITStrF01]] used by iontof in the following files:
