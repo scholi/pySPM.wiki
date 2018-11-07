@@ -1,0 +1,3 @@
+Allows you to plot the parameter logged by your logfile. If SurfaceLab is running this script will detect which logfile is beeing saved and will display the values live (the plot is refreshed every 3s in order add the new data). You can also provide as first argument the logfile path (or in windows you can drag&drop the logfile over the plotter app).
+
+![plotter_screenshot](https://github.com/scholi/pySPM/blob/master/doc/images/Capture_plotter.png)
