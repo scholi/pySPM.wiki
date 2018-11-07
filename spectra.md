@@ -1,0 +1,5 @@
+This tool can display spectra, visualize rapidly peaks assignment and perform fast mass calibration.
+You can give an ITA filename as argument or if none a GUI filedialog will ask you for one. You will then see your spectrum.
+You can navigate with the scroll of the mouse to zoom in & out. You can use the keyboard <kbd>+</kbd> and <kbd>-</kbd> to shift your spectra by ±1 Dalton. You can use left-mouse-button and drag to shift your spectra. You can perform very quick mass calibration by Right-Mouse-Click on one measurement peak (hold the mouse) the move to the element mark you want to assign your peak and release the mouse. The mass calibration values should then be updated on the left table and the mass calibration performed live so that you can see immediately the changes.
+
+![spectra_screenshot](https://github.com/scholi/pySPM/blob/master/doc/images/Capture_spectra.png)
