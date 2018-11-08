@@ -8,3 +8,21 @@ You can navigate with the scroll of the mouse <img src="https://github.com/schol
 
 ## Fragments database
 The fragments shown comes from a database delivered with the pySPM library. It is located in _pySPM/pySPM/data/elements.db_ and it is a SQlite database. You can edit it easily to add the missing fragments with free software such as this one: https://sqlitebrowser.org/
+
+## How to run the tool?
+Either from python code with:
+```python
+import pySPM.tools.spectra
+pySPM.tools.spectra.main(filename)
+```
+
+from the command line
+```bash
+python -m pySPM spectra
+```
+
+or
+
+```bash
+python -m pySPM spectra filename
+```
