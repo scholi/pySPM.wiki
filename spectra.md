@@ -4,4 +4,4 @@ You can navigate with the scroll of the mouse <img src="https://github.com/schol
 
 ![spectra_screenshot](https://github.com/scholi/pySPM/blob/master/doc/images/Capture_spectra.png)
 
-:warning: Be aware that the script overwrite the mass-calibration value sf and k0 in the ITA file with the new one found. The peaks used for the mass-calibration is not saved though. It means that if you exit the spectra tool and launch it again on the same ITA file, the mass-calibration used will be the last one saved, but you will need to start it over from scratch if you want to edit it again.
+:warning: **Be aware that the script overwrite the mass-calibration value sf and k0 in the ITA file** with the new one found. The peaks used for the mass-calibration is not saved though. It means that if you exit the spectra tool and launch it again on the same ITA file, the mass-calibration used will be the last one saved, but you will need to start it over from scratch if you want to edit it again.
