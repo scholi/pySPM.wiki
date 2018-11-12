@@ -63,3 +63,8 @@ All values are in uint32 or uint64 if not explicitly specified.
 ## Supplementary info
 
 N is usually the number of children. In the past it was thought that some block have children even when N=0 and that nums gives the exact number of children in this special case. We believe now that this was erroneous and that when N=0, no children are in the block. Now the block size is fixed once written. For this purpose iontof write specially long block header even without children so that the block can be populated afterward without resizing the block (which would be too time consuming). We now believe that nums is an indicator on the reserved size. So if nums=20, it means that the block can be populated by 20 children. If this is the case, that would be strange as the header depends on the block_name of the children. In any case we don't need this information (nums) in order to read the data properly. Note: If a children is "erased", usually N is brought back to 0 without "erasing" the information of the block itself.
+
+## Various data encoding formats
+### mass calibration
+The mass calibration is saved in _MassScale/calib_ it contains pair of _assign_ and _mcp_ keys.
+mcp contains 10 doubles having values: (t₀, m₀, δm?, ?, ?, Amplitude, other_amplitude?, ?, lower t, upper t
