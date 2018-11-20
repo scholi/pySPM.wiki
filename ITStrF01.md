@@ -44,6 +44,7 @@ Those blocks have no children and contain data compressed with zlib. It usually 
 ### Value header
 Blocks of type 01 and 03 have children. There value thus start with a header composed of 41 bytes.
 The values a is equivalent to the block name, b to Block ID, c to N, d to length1, e is found to be equal to 0.
+It was found that nums×53 is equal to the block length, but it is unclear why.
 
 ![](https://github.com/scholi/pySPM/blob/master/doc/value_header.svg)
 
