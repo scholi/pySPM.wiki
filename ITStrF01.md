@@ -63,4 +63,15 @@ All values are in uint32 or uint64 if not explicitly specified.
 ## Various data encoding formats
 ### mass calibration
 The mass calibration is saved in _MassScale/calib_ it contains pair of _assign_ and _mcp_ keys.
-mcp contains 10 doubles having values: (t₀, m₀, δm?, ?, ?, Amplitude, other_amplitude?, ?, lower t, upper t
+mcp contains 10 doubles having values: 
+
+1. t₀
+2. m₀
+3. δm?
+4. ?
+5. ?
+6. Amplitude
+7. other_amplitude?
+8. ?
+9. lower t
+10. upper t
