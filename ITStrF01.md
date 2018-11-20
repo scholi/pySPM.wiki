@@ -54,11 +54,11 @@ All values are in uint32 or uint64 if not explicitly specified.
 
 ![](https://github.com/scholi/pySPM/blob/master/doc/child_header.svg)
 
-**S:** is usually 00 or 01 and its meaning is unclear
+**S:** is usually 00, 01 or 80 and is the block Type of the child
 
 **Name offset**: It's the offset in bytes between the beginning of the values to the start of the child name
 
-**f:** unknown value
+**f:** unknown value. It seems to be =1 for blocks having data, meaning blocks of type 00 or 80 (128 dec)
 
 
 ## Supplementary info
