@@ -9,3 +9,11 @@ so if the detection path length is _L_
 if the energy _E_=_q∙U_ for the charge _q_ and the voltage _U_.
 
 ![m=\frac{2qU}{L^2}t^2](http://mathurl.com/ycpmpjdj.png)
+
+For the case of ToF-SIMS, we define a variable _sf_ as follow:
+
+![sf=\frac{2qU}{L^2}](http://mathurl.com/yddnmw2o.png)
+
+_k0_ is a time delay and the mass can be retrieved by:
+
+![m=\left(\frac{t-k0}{sf}\right)^2](http://mathurl.com/yapw4ly4.png)
