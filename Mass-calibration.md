@@ -12,7 +12,7 @@ if the energy _E_=_q∙U_ for the charge _q_ and the voltage _U_.
 
 For the case of ToF-SIMS, we define a variable _sf_ as follow:
 
-![sf=\frac{2qU}{L^2}](http://mathurl.com/yddnmw2o.png)
+![sf=\frac{L}{\sqrt{2qU}}](http://mathurl.com/ydyoxodm.png)
 
 _k0_ is a time delay and the mass can be retrieved by:
 
